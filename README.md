@@ -1,4 +1,5 @@
 # Google Classroom MCP
+![Claude listing a Java assignment, its due date and the questions in the PDF](demo.png)
 
 A read-only [MCP](https://modelcontextprotocol.io) server that lets Claude read your Google Classroom:
 courses, assignments, due dates and attached files. You host your own copy, and only your account can sign in.
