@@ -1,0 +1,22 @@
+[tool.setuptools]
+py-modules = ["app"]
+
+[project]
+name = "classroom-mcp"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp==4.2.12",
+    "py-key-value-aio[redis]==0.5.0",
+    "pypdf==7.4.2",
+]
+
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.vercel]
+entrypoint = "app:app"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = "."
